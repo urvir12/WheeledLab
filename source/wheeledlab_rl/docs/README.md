@@ -1,5 +1,7 @@
 # WheeledLab RL
 
+For the recurrent / friction-robustness drift work (what changed, why, and how to experiment), see [drifting_policy.md](drifting_policy.md).
+
 A single RL run contains an overwhelming number of parameters. It is highly advised to read the configuration hierarchy through an IDE that can navigate through class definitions.
 
 ## Configs

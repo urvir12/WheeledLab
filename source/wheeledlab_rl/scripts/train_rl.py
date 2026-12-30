@@ -1,3 +1,6 @@
+#This file is used to train RL agent in WheeledLab
+#Entry point for training
+
 ###################################
 ###### BEGIN ISAACLAB SPINUP ######
 ###################################
@@ -67,7 +70,7 @@ def main(run_cfg: RunConfig): # TODO: Add SB3 config support
     ############################
     #### CREATE ENVIRONMENT ####
     ############################
-
+    #################!!!!!!!!!!!!!!!!!!!!!!!!!!!
     env = gym.make(env_setup.task_name, cfg=env_cfg, render_mode="rgb_array" if log_cfg.video else None)
 
     ####### INSTANTIATE ENV #######

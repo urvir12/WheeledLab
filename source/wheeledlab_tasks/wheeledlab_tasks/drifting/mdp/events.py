@@ -1,3 +1,6 @@
+#This file is used to define the events for drifting environment
+#Events are used to define the actions that happen in the environment
+
 import torch
 
 import isaaclab.utils.math as math_utils

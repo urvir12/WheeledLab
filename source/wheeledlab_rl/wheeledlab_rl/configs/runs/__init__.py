@@ -1,3 +1,7 @@
+#This file is used to register the run configs to the hydra registry
+#Hydra is a command line interface for Python projects
+
+
 import wheeledlab_tasks.drifting
 
 

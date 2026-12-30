@@ -1,3 +1,6 @@
+#This file is used to register the environments to the gymnasium registry
+#Gymnasium is a library for developing and comparing RL algorithms
+
 import gymnasium as gym
 
 ########################################
